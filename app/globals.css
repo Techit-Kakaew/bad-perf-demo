@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ❌ BAD: Additional @import in global CSS — another render-blocking font request */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=block');
